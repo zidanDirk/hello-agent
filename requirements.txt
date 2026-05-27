@@ -1,4 +1,10 @@
-# Python dependencies
-openai==2.37.0
-python-dotenv==1.2.2
-google-search-results==2.4.2
+# AutoGen 软件开发团队案例依赖 (v0.7.4)
+autogen-agentchat
+autogen-ext[openai,azure]
+openai>=1.0.0
+streamlit>=1.28.0
+requests>=2.31.0
+pandas>=2.0.0
+plotly>=5.15.0
+asyncio
+dotenv
